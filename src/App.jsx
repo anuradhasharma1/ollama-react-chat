@@ -23,16 +23,17 @@ function App() {
 
   return (
     <>
-      <div>
-        <h1>AI Chat</h1>
+      <div className="flex flex-col items-center justify-center gap-4 py-10">
+        <h1 className=" font-bold text-6xl">AI Chat</h1>
         <input
+        className="border w-1/2 px-4 py-1 border-black"
           value={prompt}
           onChange={(e) => setPrompt(e.target.value)}
           placeholder="Ask Anything..."
         />
-        <button onClick={askAI}>Enter</button>
+        <button className=" bg-black text-white px-2 py-1 border border-white rounded-md cursor-pointer" onClick={askAI}>Enter</button>
         {loading && <p>Loading...</p>}
-        {response && <p>{response}</p>}
+        {response && <p className=" w-1/2 ">{response}</p>}
       </div>
     </>
   );
